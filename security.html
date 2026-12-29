@@ -21,7 +21,7 @@
 <link rel="icon" href="img/trindle.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Manrope-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261139">
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://trindle.org/security.html#page","url":"https://trindle.org/security.html","name":"Trindle: programs in boxes, and you in charge","description":"Apps, downloaded files and AI coding agents run in boxes, every permission starts off, and an assistant works inside a fence.","inLanguage":"en-GB","dateModified":"2026-11-12","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://trindle.org/security.html#page","url":"https://trindle.org/security.html","name":"Trindle: programs in boxes, and you in charge","description":"Apps, downloaded files and AI coding agents run in boxes, every permission starts off, and an assistant works inside a fence.","inLanguage":"en-GB","dateModified":"2026-12-29","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -29,7 +29,7 @@
 <div class="beta-bar">
   <div class="wrap beta-row">
     <svg class="beta-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="32" cy="10" r="5" fill="currentColor"/><circle cx="48" cy="48" r="5" fill="currentColor"/></svg>
-    <p><b>Beta</b> Official beta release day: Wednesday 11 November 2026.</p>
+    <p><b>Beta</b> 0.9.1 beta 4 is out.</p>
   </div>
 </div>
 <header class="site-head">
@@ -109,11 +109,11 @@
           <div><b>Flatpaks</b><span>They use bubblewrap themselves.</span></div>
           <div><b>AppImages and plugins</b><span>Each runs in its own box. A plugin gets only the permissions it declared.</span></div>
           <div><b>Programs started from Folders</b><span>When you use Open or Open with.</span></div>
-          <div><b>Downloaded files</b><span>A file in Downloads, or one marked by your browser, opens in a box with no network and none of your folders. The box holds only that file, read-only. A notice tells you, and you can switch this off in Settings, Permissions.</span></div>
+          <div><b>Downloaded files</b><span>A file in Downloads, or one marked by your browser, opens with no network and none of your folders when a Debian program or AppImage opens it. Flatpak apps open it as usual, inside their own box. A notice tells you, and you can switch this off in Apps, Permissions.</span></div>
           <div><b>AI coding agents</b><span>In a fence of their own, <a href="#agents">described below</a>.</span></div>
         </div>
       </div>
-      <div class="note warn" style="align-self:start"><b>A limit, stated plainly.</b> A program you start outside a box, from a shell or from your browser's own Open button, is not fenced. The first time one reaches the network or opens your files, Trindle tells you afterwards, once, but it can't stop it. Trindle's own parts and the system itself stay outside the boxes.</div>
+      <div class="note warn" style="align-self:start"><b>A limit, stated plainly.</b> A program you start outside a box, from a shell or from your browser's own Open button, is not fenced. The first time one opens your files, Trindle tells you afterwards, once, but it can't stop it. A notice the first time one reaches the network is off to begin with and is switched on in Apps, Permissions. Trindle's own parts and the system itself stay outside the boxes.</div>
     </div>
   </div>
 </section>
@@ -129,7 +129,7 @@
           <div><b>A warning when it looks odd</b><span>If a calculator asks for the internet, or a photo app asks for your keyboard, Trindle shows a plain warning. Risky permissions always carry one.</span></div>
           <div><b>Who decides</b><span>You do. A Flatpak or a plugin says what it wants. A .deb says nothing, so Trindle works out what it probably needs from what it is built with and its category, and tells you it is a guess.</span></div>
           <div><b>Again after an update</b><span>If an update wants more than before, the window comes back.</span></div>
-          <div><b>Change it later</b><span>In Settings, System, Permissions there is one row per app, with a round icon for each permission. The icon is filled when the permission is allowed.</span></div>
+          <div><b>Change it later</b><span>In Apps, Permissions there is a tab for each kind of app, and one row per app, with a round icon for each permission. The icon is filled when the permission is allowed.</span></div>
         </div>
         <p style="margin-top:.9rem;color:var(--muted-fg)">The window takes the keyboard as it opens, so it works without a mouse, and Escape leaves the choices as they were. The desktop passes no made-up key press or click to the window, so a program can't answer for you.</p>
       </div>
@@ -173,7 +173,7 @@
           <div><b>Devices</b><span>Speakers, microphones, Bluetooth, Wi-Fi in range and drives.</span></div>
         </div>
         <h3 style="margin-top:1.1rem">What it can do only after you say yes</h3>
-        <p>An on-screen window asks first. The cross, Escape, closing the window, or two minutes of silence all count as no. After you say yes, it can start an app, bring a window to the front, close a window, change one Trindle setting from a fixed list, set light or dark and the accent colour, install or remove a Flathub app, change a Flathub app's permissions, join a known or open Wi-Fi network, pair a Bluetooth device, or undo a previous change.</p>
+        <p>An on-screen window asks first. The cross, Escape, closing the window, or two minutes of silence all count as no. After you say yes, it can start an app, bring a window to the front, close a window, change one Trindle setting from a fixed list, set light or dark and the accent colour, install or remove a Flathub app, change a Flathub app's permissions, restart a Flathub app, change one of its settings or clear its cache, join a known or open Wi-Fi network, pair a Bluetooth device, or undo a previous change.</p>
       </div>
       <div class="reveal d1">
         <div class="ico-row"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h2 style="font-size:1.6rem">An assistant, inside a fence</h2></div>
@@ -225,8 +225,6 @@
       <p>These are planned and are not in Trindle yet.</p>
       <ul>
         <li>Locking the system files by default. You can already lock them with a switch in Settings, Snapshots, but the Trindle Installer doesn't turn it on yet.</li>
-        <li>The Permissions page listing the boxes round AppImages and programs started from Folders.</li>
-        <li>An assistant that can restart a misbehaving program, change that program's own settings or clear its cache, and never change Trindle itself.</li>
         <li>A signed whole-system image, and a signed start-up for Trindle itself.</li>
       </ul>
     </div>
@@ -300,7 +298,7 @@
     <p class="foot-small foot-owner">&copy; The Trindle project</p>
     <nav class="foot-legal" aria-label="About this site"><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a><a href="accessibility.html">Accessibility</a><a href="complaints.html">Complaints</a></nav>
     </div>
-    <p class="foot-small foot-updated">Page last updated <time datetime="2026-11-12">12 November 2026</time></p>
+    <p class="foot-small foot-updated">Page last updated <time datetime="2026-12-29">29 December 2026</time></p>
   </div>
 </footer>
 

@@ -14,6 +14,7 @@
 - [Put Trindle on a computer](https://trindle.org/install.html): Write the image to a USB stick, look round before you change anything, and install in about three minutes.
 - [The eight pictures on the disk | Trindle](https://trindle.org/news/2026-09-wallpapers.html): The wallpapers that come with Trindle: new pictures in the manner of masters from the Netherlands, France, England and Spain, with the Trindle mark worked in.
 - [Eleven new pictures and four that move | Trindle](https://trindle.org/news/2026-10-wallpapers.html): Eleven new wallpapers made from the Trindle mark, and four that move: a mosaic, an orbit, ripples and a sunrise.
+- [Beta 4 is out: 17 languages and easier updates | Trindle](https://trindle.org/news/2026-11-beta-4.html): Trindle 0.9.1 beta 4 is out: clearer updates, 17 languages, a swap file that can hibernate and quicker fault reports.
 - [No bar, no dock, no menu. Trindle beta is here | Trindle](https://trindle.org/news/2026-11-beta.html): Trindle has no bar along an edge, no menu at one end and no icons across the middle. What is in the beta, how to get it, and how updates arrive.
 - [News | Trindle](https://trindle.org/news/): Trindle writing: releases, changes of mind, and the odd nice picture.
 - [What is coming next | Trindle](https://trindle.org/next.html): The plans after the first release: help from a distance, a screen you can share with one click, and a health check for a computer you look after.
