@@ -343,7 +343,7 @@ What `network`, `files`, `sound`, `microphone`, `notifications` and
   question only the person may answer is showing.
 - **`capture`** adds Trindle's own protocol `trindle_input_capture_v1`
   (`src/compose/protocols/input_capture.xml`) to the box's socket, to take the
-  mouse and keyboard while the pointer is over on another computer. An orange
+  mouse and keyboard while the pointer is over on another computer. A violet
   dot shows on every screen while it holds them, Ctrl+Alt+Shift held for one
   second takes them back, and a take is honoured only within five seconds of
   the person running the plugin's ring icon, menu line or shortcut.

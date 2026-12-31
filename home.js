@@ -103,3 +103,18 @@
     f.focus();
   });
 })();
+
+if (navigator.clipboard) {
+  document.querySelectorAll('button[data-copy]').forEach(function (b) {
+    b.hidden = false;
+    b.setAttribute('aria-live', 'polite');
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(b.parentNode.querySelector('p').textContent).then(function () {
+        b.textContent = 'Copied';
+        b.removeAttribute('aria-label');
+      }, function () {
+        getSelection().selectAllChildren(b.parentNode.querySelector('p'));
+      });
+    });
+  });
+}

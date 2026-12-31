@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/trindle.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Manrope-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261139">
+<link rel="stylesheet" href="style.css?v=20261142">
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://trindle.org/safety.html#page","url":"https://trindle.org/safety.html","name":"Trindle: a snapshot before every package change","description":"A system snapshot is taken before and after every package install, update and removal, with its own entry in the boot menu if the computer won't start.","inLanguage":"en-GB","dateModified":"2026-12-29","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
 </head>
 <body>
@@ -29,7 +29,7 @@
 <div class="beta-bar">
   <div class="wrap beta-row">
     <svg class="beta-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="32" cy="10" r="5" fill="currentColor"/><circle cx="48" cy="48" r="5" fill="currentColor"/></svg>
-    <p><b>Beta</b> 0.9.1 beta 4 is out.</p>
+    <p><b>Beta</b> 0.9.5 beta 5 is out.</p>
   </div>
 </div>
 <header class="site-head">
@@ -109,11 +109,11 @@
     </div>
   </div>
 </section>
-<section class="band reveal strip"><div class="wrap"><div class="band-in"><div class="band-media"><figure class="shot close"><img src="img/apps-move-your-apps.jpg" alt="Apps on its Move your apps page: switches for what to take, a button to make the backup, and a place to choose a backup file to put back" loading="lazy" width="1278" height="741"></figure><p style="font-size:1rem;color:var(--muted-fg);margin-top:.6rem">Move your apps is in Apps' own list, under Software sources.</p></div><div class="band-words">
+<section class="band reveal strip"><div class="wrap"><div class="band-in"><div class="band-media"><figure class="shot close"><img src="img/apps-move-your-apps.jpg" alt="Apps on its Move apps page: the pages down the left, a search box at the top, and switches for what to back up" loading="lazy" width="1102" height="794"></figure><p style="font-size:1rem;color:var(--muted-fg);margin-top:.6rem">Move apps is in Apps' own list, under Plugins.</p></div><div class="band-words">
   <div class="split">
     <div class="holder" style="max-width:none">
       <h2>Take your desktop with you</h2>
-      <p class="lead" style="color:var(--fg)">In Apps, choose <b>Move your apps</b>. Switch on what to take: your apps, their own data, your AppImages and Trindle's settings. Trindle makes one backup file in your home folder. Copy it to a USB stick or to cloud storage.</p>
+      <p class="lead" style="color:var(--fg)">In Apps, choose <b>Move apps</b>. Switch on what to take: your apps, their own data, your AppImages and Trindle's settings. Trindle makes one backup file in your home folder. Copy it to a USB stick or to cloud storage.</p>
       <p style="color:var(--fg)">On the other computer, open the same page, press Choose a backup file and pick the file. Trindle installs the apps fresh from Flathub and puts back their data and your settings. Log out and back in to see every setting.</p>
       <p style="color:var(--fg)">Trindle Flat makes the same kind of file, ending in .fmpack, It can open a Trindle backup, and you can choose a backup or app list made by Flat here.</p>
     </div>
@@ -152,7 +152,7 @@
         <h3>The two ways to unlock it</h3>
         <div class="rows">
           <div><b>A password</b><span>You type it every time the computer starts, before anything else appears. Only that password opens the disk, so you don't have to trust anything else.</span></div>
-          <div><b>This computer's chip</b><span>The TPM chip opens the disk, so you type nothing at start-up and the computer goes straight to the login screen. The password you chose is still your way back in if the board is replaced or the chip refuses to open the disk.</span></div>
+          <div><b>This computer's chip</b><span>The TPM chip opens the disk, so you usually type nothing at start-up. After a new kernel or boot loader it asks for the password once and the computer goes straight to the login screen. The password you chose is still your way back in if the board is replaced or the chip refuses to open the disk.</span></div>
           <div><b>Neither</b><span>You can leave the disk unlocked. Anyone who takes the drive out can read everything on it.</span></div>
         </div>
         <p style="margin-top:.9rem;color:var(--muted-fg)">The installer can suggest a passphrase if you would rather not make one up. It never refuses a password. A bar shows how strong your password is and roughly how long a computer would take to guess it. The installer asks for the password twice, so a typing mistake can't lock you out.</p>
@@ -216,7 +216,7 @@
         <div class="actions"><a class="btn btn-primary" href="install.html">How to install it</a></div>
         <div style="margin-top:1.2rem"><div class="note warn"><b>Use at your own risk.</b> Trindle is provided as it is, with no warranty of any kind, and you use it entirely at your own risk. It changes how the computer starts, logs in and manages its disks. Back up everything that matters first.</div></div>
       </div>
-      <figure class="shot close"><img src="img/installer-welcome.jpg" alt="The Trindle Installer's first page, with the mark at the start of a line of eight steps and boxes for language, keyboard and time" loading="lazy" width="920" height="600"></figure>
+      <figure class="shot close"><img src="img/installer-welcome.jpg" alt="The Trindle Installer's first page, with the mark at the start of a line of eight steps and boxes for language, keyboard and time" loading="lazy" width="920" height="633"></figure>
     </div>
   </div>
 </section>
@@ -235,7 +235,7 @@
     <circle cx="18.5" cy="32" r="2.6"/><circle cx="22.45" cy="22.45" r="2.6"/>
   </g>
 </svg><span>Trindle</span></a>
-        <p class="lead" style="font-size:1rem;margin-top:.6rem">No bar, no dock, no menu. A desktop with just one ring, written in Rust and made for a mouse or a touchscreen.</p>
+        <p class="lead" style="font-size:1rem;margin-top:.6rem">A desktop with one ring, or a bar if you prefer. Written in Rust, for a mouse or a touchscreen.</p>
       </div>
       <div>
         <h3>Try to accept our cookies</h3>
@@ -254,6 +254,7 @@
           <li><a href="about.html">About</a></li>
           <li><a href="thanks.html">Thanks</a></li>
           <li><a href="next.html">What is next</a></li>
+          <li><a href="other-ways.html">Other ways to help</a></li>
           </ul>
       </div>
     </div>

@@ -20,8 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/trindle.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Manrope-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261139">
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://trindle.org/install.html#page","url":"https://trindle.org/install.html","name":"Put Trindle on a computer","description":"Write the image to a USB stick, look round before you change anything, and install in about three minutes.","inLanguage":"en-GB","dateModified":"2026-12-29","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
+<link rel="stylesheet" href="style.css?v=20261142">
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://trindle.org/install.html#page","url":"https://trindle.org/install.html","name":"Put Trindle on a computer","description":"Write the image to a USB stick, look round before you change anything, and install in about three minutes.","inLanguage":"en-GB","dateModified":"2026-12-31","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -29,7 +29,7 @@
 <div class="beta-bar">
   <div class="wrap beta-row">
     <svg class="beta-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="32" cy="10" r="5" fill="currentColor"/><circle cx="48" cy="48" r="5" fill="currentColor"/></svg>
-    <p><b>Beta</b> 0.9.1 beta 4 is out.</p>
+    <p><b>Beta</b> 0.9.5 beta 5 is out.</p>
   </div>
 </div>
 <header class="site-head">
@@ -64,7 +64,7 @@
     <div class="hero-grid">
       <div>
         <h1>Putting it on a computer</h1>
-        <p class="lead">Write the image to a USB stick, start the computer from it, and try Trindle before you change anything on the disk. When you are ready, the Trindle Installer asks four things and does the rest.</p>
+        <p class="lead">Write the image to a USB stick, start the computer from it, and try Trindle before you change anything on the disk. When you are ready, the Trindle Installer asks a few questions and does the rest.</p>
         <p>Trindle is a whole operating system, and the image is the only way to install it. It cannot be added to a Debian you already have.</p>
         <p>Try it from the stick for as long as you like, and think twice before making it the only system on a computer you depend on. Installing replaces everything on the disk you choose, or makes an existing partition smaller to make room beside it, and that cannot always be undone.</p>
         <div class="actions">
@@ -75,7 +75,7 @@
       <div class="panel">
         <h2 style="font-size:1.0625rem;letter-spacing:0">What you need</h2>
         <div class="rows">
-          <div><b>A computer</b><span>64-bit Intel or AMD.</span></div>
+          <div><b>A computer</b><span>64-bit Intel or AMD. A few tablets and mini PCs with 32-bit UEFI also start it: install there on a whole disk only, without the chip. Tried in a virtual machine, not yet on such a computer.</span></div>
           <div><b>Disk space</b><span>The installer needs a disk of at least 20 GB. It has been tested on a 30 GB disk.</span></div>
           <div><b>Memory</b><span>The installer needs at least 1 GB of memory.</span></div>
           <div><b>Encryption</b><span>The installer can encrypt the disk only on a computer that starts with UEFI, not on one that starts the old BIOS way.</span></div>
@@ -92,8 +92,8 @@
         <div><b>Based on Debian</b><span>Trindle is based on Debian, and the image is the only way to install it.</span></div>
         <div><b>Firmware</b><span>The image includes firmware and drivers from Debian's non-free-firmware section, for Wi-Fi, Bluetooth, graphics and sound, and the NVIDIA detection tool from Debian's non-free section. None of it is free software.</span></div>
         <div><b>Source and licence</b><span>The source code is at <a href="https://github.com/trindle-os" target="_blank" rel="noopener">github.com/trindle-os<span class="sr-only"> (opens in a new tab)</span></a>. Trindle is under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GNU General Public License, version 3 or later<span class="sr-only"> (opens in a new tab)</span></a>.</span></div>
-        <div><b>Background calls</b><span>A fresh Trindle checks by itself for updates, the network and the time. <a href="privacy.html">The privacy page has the details.</a></span></div>
-        <div id="checksum"><b>Check the download</b><span>SHA-256: <code id="sha256">7b82a39a38d095beb03fd8827e7d4afd057790b0f4cc27577d6d0f7845455bd7</code> <a id="signature" href="https://github.com/trindle-os/trindle/releases/latest/download/SHA256SUMS.sig">Signature</a></span></div>
+        <div><b>Background calls</b><span>A fresh Trindle checks by itself for updates, the network and the time. New installs also update once a day. Trindle's updates come out on Fridays. An urgent security fix can come sooner. <a href="privacy.html">The privacy page has the details.</a></span></div>
+        <div id="checksum"><b>Check the download</b><span>SHA-256: <code id="sha256">473ecf8388b97a9471ab45c758196ac8f36b00302bf2a040b23105c3721b4124</code> <a id="signature" href="https://github.com/trindle-os/trindle/releases/latest/download/SHA256SUMS.sig">Signature</a></span></div>
       </div>
     </div>
   </div>
@@ -111,9 +111,10 @@
           <li><b>Download the image.</b><span>One .iso file, from the <a href="get/">download page</a>, which also shows its SHA-256 and signature.</span></li>
           <li><b>Write it to a USB stick.</b><span>Use Impression, balenaEtcher or dd, described below. Everything already on the stick is replaced.</span></li>
           <li><b>Start the computer from the stick.</b><span>Plug it in, switch on and hold the key for the boot menu. That is F12 on many computers, F9 on others, and Escape or F11 elsewhere. We haven't tried Trindle with Secure Boot on yet. If the computer won't start from the stick, turn Secure Boot off in the firmware settings.</span></li>
-          <li><b>Try Trindle.</b><span>It runs from the stick, with the ring, Apps and Settings all working. Nothing is written to the computer's own disk. Open the ring, look round, and decide.</span></li>
+          <li><b>Ring or bar.</b> The first window asks which you want. Look around first, or install. In the installer you also say whether you want Flatpak: and with No there is no web browser. <b>Try Trindle.</b><span>It runs from the stick, with the ring, Apps and Settings all working. Nothing is written to the computer's own disk. Open the ring, look round, and decide.</span></li>
           <li><b>Press Install Trindle.</b><span>It is the main button on the welcome window, and it is among the favourites in the ring too. This starts the Trindle Installer, which still changes nothing until you press Install on its Ready page.</span></li>
         </ol>
+        <figure style="margin-top:1.1rem"><img class="fig" src="img/first-window.jpg" alt="The first window on the stick: Ring or bar, a note about virtual machines, and buttons to look around first or install" loading="lazy" width="920" height="700"></figure>
       </div>
       <div><div class="note warn" style="margin-top:1.1rem"><b>Read this before you write a USB stick.</b> Install it on a spare computer, or alongside a system you can still start, and back up anything on the disk that matters to you.</div></div>
     </div>
@@ -136,12 +137,12 @@
     </div>
   </div>
 </section>
-<section class="band reveal strip"><div class="wrap"><div class="band-in"><div class="band-media"><figure class="shot close"><img src="img/installer-welcome.jpg" alt="The Trindle Installer's first page, with the mark at the start of a line of eight steps and boxes for language, keyboard and time" loading="lazy" width="920" height="600"></figure></div><div class="band-words">
+<section class="band reveal strip"><div class="wrap"><div class="band-in"><div class="band-media"><figure class="shot close"><img src="img/installer-welcome.jpg" alt="The Trindle Installer's first page, with the mark at the start of a line of eight steps and boxes for language, keyboard and time" loading="lazy" width="920" height="633"></figure></div><div class="band-words">
   <div class="holder" style="max-width:none">
     <h2>What the Trindle Installer asks</h2>
-    <p class="lead" style="color:var(--fg)">The installer asks four questions, then shows a summary in sentences. The mark rolls one stop along its line at each step, so you can always see where you are and how much is left. The Back button works until the install starts. Nothing is written until you press Install on the Ready page and then press it again to confirm.</p>
+    <p class="lead" style="color:var(--fg)">The installer asks a few questions, then shows a summary in sentences. The mark rolls one stop along its line at each step, so you can always see where you are and how much is left. The Back button works until the install starts. Nothing is written until you press Install on the Ready page and then press it again to confirm.</p>
   </div>
-  <div class="panel" style="margin-top:1.25rem"><figure><img class="fig" src="img/installer-steps.jpg" alt="The line of steps at the top of the Trindle Installer, Welcome, Disk, Privacy, Password, You, Ready, Installing and Done, with the mark stopped at Privacy, the third" loading="lazy" width="920" height="130"><figcaption>The Trindle Installer marks where you are: the mark rolls one stop along the line for each step.</figcaption></figure></div>
+  <div class="panel" style="margin-top:1.25rem"><figure><img class="fig" src="img/installer-steps.jpg" alt="The line of steps at the top of the Trindle Installer, Welcome, Disk, Privacy, Password, Ready, Account, Installing and Done, with the mark stopped at Privacy, the third" loading="lazy" width="920" height="90"><figcaption>The Trindle Installer marks where you are: the mark rolls one stop along the line for each step.</figcaption></figure></div>
 </div></div></div></section>
 
 <section id="questions" style="padding-top:1.5rem">
@@ -158,13 +159,13 @@
       </div>
       <div class="panel lift reveal">
         <div class="ico-row"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h5"/></svg><h3>A swap file</h3></div>
-        <figure class="shot close" style="margin-bottom:1rem"><img src="img/installer-swap.jpg" alt="The swap file card in the Trindle Installer: a swap file of 16 GB, switched on, with its note about hibernating and room to spare" loading="lazy" width="315" height="185"></figure>
+        <figure class="shot close" style="margin-bottom:1rem"><img src="img/installer-swap.jpg" alt="The swap file card in the Trindle Installer: a swap file of 4 GB, switched on, big enough to hibernate" loading="lazy" width="300" height="116"></figure>
         <p>The installer offers a swap file big enough to hibernate, or 8 GB or 4 GB where that fits better. It is on to begin with, and the installer makes it only where the disk has plenty of room to spare. It gives the computer room to hibernate, which keeps everything open while the power is off, and somewhere to turn when memory runs short. It is kept out of the snapshots.</p>
         <p>If Secure Boot is on, the installer says plainly that this computer can't hibernate, and that the swap file still helps when memory runs short.</p>
       </div>
       <div class="panel lift reveal d1">
         <div class="ico-row"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><h3>Whether to encrypt the disk</h3></div>
-        <p>You can choose a password that you type before anything else appears, or this computer's TPM chip. The chip unlocks the disk itself, so after the first start you type nothing at start-up. The first start still asks for the password once, while the chip learns the computer. The installer says which of the two this computer can do. Or you can leave the disk unencrypted. The installer asks for the password twice, and a button suggests a passphrase.</p>
+        <p>You can choose a password that you type before anything else appears, or this computer's TPM chip. The chip unlocks the disk itself, so after the first start you usually type nothing. After a new kernel or boot loader it asks for the password once. You can also add a PIN of 6 to 12 digits. The first start still asks for the password once, while the chip learns the computer. The installer says which of the two this computer can do. Or you can leave the disk unencrypted. The installer asks for the password twice, and a button suggests a passphrase.</p>
         <p>At each start you type the password on the keyboard you chose under Language. The box has an eye to show what you typed, and Tab does the same.</p>
       </div>
       <div class="panel lift reveal">
@@ -192,7 +193,7 @@
       <p>What to do once you are logged in and looking at the desktop.</p>
     </div>
     <div class="grid g4">
-      <div class="panel lift reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg><h3>Pick some apps</h3><p>The Welcome offers common apps. Pick what you want and press Install the chosen apps. Almost nothing is installed to begin with, and that includes a web browser.</p></div>
+      <div class="panel lift reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg><h3>Pick some apps</h3><p>The Welcome offers common apps. Pick what you want and press Install the chosen apps. With Flatpak, Firefox is ticked to begin with. It installs unless you untick it, also when you close or skip the Welcome. It is downloaded, so it needs the internet.</p></div>
       <div class="panel lift reveal d1"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 9a15 15 0 0 1 19 0"/><path d="M6 12.5a10 10 0 0 1 12 0"/><path d="M9.5 16a5 5 0 0 1 5 0"/><circle cx="12" cy="19.5" r="1"/></svg><h3>Join the Wi-Fi</h3><p>Open the ring, click the Wi-Fi icon in the middle, switch Wi-Fi on, press Connect beside your network and, if it asks, type the password and press Join.</p></div>
       <div class="panel lift reveal d2"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"/></svg><h3>Set the screen size</h3><p>Open Settings, Display, Size. If a change looks wrong, do nothing and it puts itself back after fifteen seconds.</p></div>
       <div class="panel lift reveal d3"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><h3>Switch locking on</h3><p>Open Settings, Power. Locking is off to begin with. Once it is on, your password unlocks the computer, or a four-digit PIN if you also choose one.</p></div>
@@ -218,7 +219,7 @@
     <circle cx="18.5" cy="32" r="2.6"/><circle cx="22.45" cy="22.45" r="2.6"/>
   </g>
 </svg><span>Trindle</span></a>
-        <p class="lead" style="font-size:1rem;margin-top:.6rem">No bar, no dock, no menu. A desktop with just one ring, written in Rust and made for a mouse or a touchscreen.</p>
+        <p class="lead" style="font-size:1rem;margin-top:.6rem">A desktop with one ring, or a bar if you prefer. Written in Rust, for a mouse or a touchscreen.</p>
       </div>
       <div>
         <h3>Try to accept our cookies</h3>
@@ -237,6 +238,7 @@
           <li><a href="about.html">About</a></li>
           <li><a href="thanks.html">Thanks</a></li>
           <li><a href="next.html">What is next</a></li>
+          <li><a href="other-ways.html">Other ways to help</a></li>
           </ul>
       </div>
     </div>
@@ -271,7 +273,7 @@
     <p class="foot-small foot-owner">&copy; The Trindle project</p>
     <nav class="foot-legal" aria-label="About this site"><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a><a href="accessibility.html">Accessibility</a><a href="complaints.html">Complaints</a></nav>
     </div>
-    <p class="foot-small foot-updated">Page last updated <time datetime="2026-12-29">29 December 2026</time></p>
+    <p class="foot-small foot-updated">Page last updated <time datetime="2026-12-31">31 December 2026</time></p>
   </div>
 </footer>
 

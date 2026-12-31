@@ -16,11 +16,13 @@
 - [Eleven new pictures and four that move | Trindle](https://trindle.org/news/2026-10-wallpapers.html): Eleven new wallpapers made from the Trindle mark, and four that move: a mosaic, an orbit, ripples and a sunrise.
 - [Beta 4 is out: 17 languages and easier updates | Trindle](https://trindle.org/news/2026-11-beta-4.html): Trindle 0.9.1 beta 4 is out: clearer updates, 17 languages, a swap file that can hibernate and quicker fault reports.
 - [No bar, no dock, no menu. Trindle beta is here | Trindle](https://trindle.org/news/2026-11-beta.html): Trindle has no bar along an edge, no menu at one end and no icons across the middle. What is in the beta, how to get it, and how updates arrive.
+- [Beta 5: a bar, more desktops and updates by themselves | Trindle](https://trindle.org/news/2026-12-beta-5.html): Trindle 0.9.5 beta 5 adds a bar you can choose, up to nine desktops, daily updates and Debian apps in Apps.
 - [News | Trindle](https://trindle.org/news/): Trindle writing: releases, changes of mind, and the odd nice picture.
 - [What is coming next | Trindle](https://trindle.org/next.html): The plans after the first release: help from a distance, a screen you can share with one click, and a health check for a computer you look after.
+- [Other ways to help | Trindle](https://trindle.org/other-ways.html): Report a fault, try Trindle on your computer, suggest an idea, translate or help others.
 - [Privacy | Trindle](https://trindle.org/privacy.html): Trindle runs on your own computer and sends nothing about you. This site sets no cookies and runs no analytics.
 - [Trindle: a snapshot before every package change](https://trindle.org/safety.html): A system snapshot is taken before and after every package install, update and removal, with its own entry in the boot menu if the computer won't start.
-- [Trindle: programs in boxes, and you in charge](https://trindle.org/security.html): Apps, downloaded files and AI coding agents run in boxes, every permission starts off, and an assistant works inside a fence.
+- [Trindle: programs in boxes, and you in charge](https://trindle.org/security.html): Apps, downloaded files and AI coding agents run in boxes, every permission has a switch, and an assistant works inside a fence.
 - [Thanks](https://trindle.org/thanks.html): The projects Trindle is built on, with a link to each and a way to donate to those that accept it.
 - [A look round Trindle](https://trindle.org/tour.html): The ring, its quick panels, notifications, Settings, Apps and the rest, with a picture of each.
 - [Trindle in a virtual machine](https://trindle.org/virtual-machine.html): Trindle has been tested in a QEMU virtual machine with 4 GB of memory, 4 processors and a 30 GB disk. Here is that setup.

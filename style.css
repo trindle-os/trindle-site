@@ -135,7 +135,7 @@ pre code { background: none; border: 0; padding: 0; font-size: .8125rem; }
 .menu-list a:last-child { border-bottom: 0; }
 .menu-list a[aria-current="page"] { background: var(--accent-container); color: var(--on-accent-container); }
 
-@media (max-width: 69rem) {
+@media (max-width: 75.625rem) {
   .site-head { z-index: 60; }
   .menu { position: static; }
   .nav { display: none; }
@@ -974,3 +974,15 @@ a, button, summary { touch-action: manipulation; }
 .sell-more { text-align: center; margin: 1.75rem 0 0; color: var(--muted-fg); }
 .sell-more a { color: var(--fg); font-weight: 600; }
 @media (max-width: 40rem) { .safeguards .fig .t, .safeguards .fig .t-on { font-size: 24px; } .safeguards .fig .t-dim { font-size: 20px; } }
+
+.big-bar { padding: 2.25rem 0; }
+.big-row { display: flex; flex-direction: column; align-items: center; gap: .6rem; text-align: center; }
+.big-row p { margin: 0; color: var(--on-accent); }
+.big-title { font-size: clamp(2rem, 7vw, 3.75rem); font-weight: 800; line-height: 1.05; }
+.big-sub { font-size: 1.125rem; }
+.big-btn { background: var(--on-accent); color: var(--accent); margin-top: .6rem; }
+
+.say { border: 1px solid var(--border); border-radius: 12px; padding: .8rem; margin: .75rem 0; background: var(--bg); }
+.say p { margin: 0 0 .6rem; color: var(--fg); user-select: all; }
+.say .btn { font: inherit; font-weight: 700; cursor: pointer; }
+.say p { overflow-wrap: anywhere; }
