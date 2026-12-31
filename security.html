@@ -16,12 +16,12 @@
 <meta property="og:image" content="https://trindle.org/img/share-ring.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Trindle ring inside glowing gold rings, with the words No bar, No dock, No menu">
+<meta property="og:image:alt" content="The Trindle ring and the Trindle bar side by side, with the words Ring or bar">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/trindle.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Manrope-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=20261142">
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://trindle.org/security.html#page","url":"https://trindle.org/security.html","name":"Trindle: programs in boxes, and you in charge","description":"Apps, downloaded files and AI coding agents run in boxes, every permission has a switch, and an assistant works inside a fence.","inLanguage":"en-GB","dateModified":"2026-12-29","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://trindle.org/security.html#page","url":"https://trindle.org/security.html","name":"Trindle: programs in boxes, and you in charge","description":"Apps, downloaded files and AI coding agents run in boxes, every permission has a switch, and an assistant works inside a fence.","inLanguage":"en-GB","dateModified":"2026-12-31","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -75,6 +75,18 @@
   </div>
 </section>
 
+<section aria-labelledby="new5" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="new5">New in beta 5</h2></div>
+    <div class="grid g2">
+      <div class="panel lift reveal"><h3>Your password first</h3><p>Switching on read aloud or the on-screen keyboard, pairing a Bluetooth device, letting a plugin control the mouse and keyboard and sharing a folder with AI programs all ask for the administrator's password.</p></div>
+      <div class="panel lift reveal d1"><h3>Debian's apps in boxes</h3><p>An app from Debian's list runs in a box of its own, as a downloaded .deb does.</p></div>
+      <div class="panel lift reveal"><h3>Permissions in view</h3><p>Apps shows what each app was given, with a button to Permissions, where you change it.</p></div>
+      <div class="panel lift reveal d1"><h3>Fingerprint unlock</h3><p>A fingerprint reader can unlock the lock screen, beside the password.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="boxes" style="padding-top:1rem">
   <div class="wrap">
     <div class="split">
@@ -84,7 +96,7 @@
         <div class="rows">
           <div><b>Each .deb apart</b><span>It goes into a folder of its own with its own libraries and runs in a box. Nothing is installed for the whole computer. When you remove the app, everything that belongs to it goes.</span></div>
           <div><b>Starts with what it needs</b><span>A .deb gets what it needs at install. An AppImage starts with the internet, sound and your Documents, Downloads, Pictures, Music, Videos and Desktop folders. System folders are read-only. A web browser or Electron app from a .deb runs without its own inner sandbox, so Trindle's box alone holds it and a bad web page could reach everything that app holds.</span></div>
-          <div><b>Refused if it doesn't fit</b><span>Trindle turns down a .deb that contains a driver or a background service, and explains why in plain words.</span></div>
+          <div><b>Drivers ask first</b><span>A driver or a background service from a .deb can be installed for the whole computer, outside any box. A warning first says what it holds, what else changes and what could go wrong, and Uninstall takes it off again.</span></div>
           <div><b>Kept patched</b><span>When Debian fixes a package that a box contains, a daily timer replaces the copy. This happens on mains power only.</span></div>
         </div>
         <div class="note info" style="margin-top:1rem"><b>Restricted by default, but not sealed off.</b> Boxes still share the screen and the graphics card with everything else.</div>
@@ -94,7 +106,7 @@
         <div class="rows">
           <div><b>Your files</b><span>A box sees only the files it has been given. Allowing shows it only Documents, Downloads, Pictures, Music, Videos and Desktop. It never sees your whole home folder or your hidden settings files, so nothing in the box can make itself start outside it.</span></div>
           <div><b>The screen</b><span>A box can't take screenshots, read what you copy at any moment, fake a key press or draw over other windows, unless you allow the screen.</span></div>
-          <div><b>The microphone</b><span>Playing sound and listening are separate. A box that is allowed sound gets a small guard that lets playback through and refuses every request to record.</span></div>
+          <div><b>The microphone</b><span>Playing sound and listening are separate. An app that wants to record asks first: Always allow, Allow, No or Never allow. Turning it off in Apps stops a recording at once. An app from Flathub with sound can record without asking.</span></div>
           <div><b>Older programs</b><span>When a box needs X11, it gets its own Xwayland, never the desktop's, so it can't watch other apps.</span></div>
           <div><b>Your computer's details</b><span>A box sees only the few items in the hardware list that graphics need. It doesn't see the make, the serial number or the full parts list.</span></div>
           <div><b>Risky requests</b><span>A short filter refuses things ordinary apps never need: typing into the terminal that started them, loading kernel parts, tracing other programs, changing the clock, and building a box inside the box.</span></div>
@@ -299,7 +311,7 @@
     <p class="foot-small foot-owner">&copy; The Trindle project</p>
     <nav class="foot-legal" aria-label="About this site"><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a><a href="accessibility.html">Accessibility</a><a href="complaints.html">Complaints</a></nav>
     </div>
-    <p class="foot-small foot-updated">Page last updated <time datetime="2026-12-29">29 December 2026</time></p>
+    <p class="foot-small foot-updated">Page last updated <time datetime="2026-12-31">31 December 2026</time></p>
   </div>
 </footer>
 

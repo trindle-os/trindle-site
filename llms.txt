@@ -10,7 +10,7 @@
 - [Cookies | Trindle](https://trindle.org/cookies.html): This site sets no cookies, runs no analytics and loads nothing from anyone else until you press play on the video. That is why there is no banner.
 - [Download Trindle](https://trindle.org/get/): A desktop with no bar, no dock and no menu: everything lives in one circle, built for your cursor and your fingertip. Written in Rust.
 - [Using Trindle, and why it works that way](https://trindle.org/help.html): How to use each part of Trindle, and the reason behind each choice, in plain words.
-- [Trindle](https://trindle.org/): No bar, no dock, no menu: everything lives in one circle, built for your cursor and your fingertip. Written in Rust.
+- [Trindle](https://trindle.org/): A desktop for Debian with a ring or a bar, your choice. Made for your cursor and your fingertip. Written in Rust.
 - [Put Trindle on a computer](https://trindle.org/install.html): Write the image to a USB stick, look round before you change anything, and install in about three minutes.
 - [The eight pictures on the disk | Trindle](https://trindle.org/news/2026-09-wallpapers.html): The wallpapers that come with Trindle: new pictures in the manner of masters from the Netherlands, France, England and Spain, with the Trindle mark worked in.
 - [Eleven new pictures and four that move | Trindle](https://trindle.org/news/2026-10-wallpapers.html): Eleven new wallpapers made from the Trindle mark, and four that move: a mosaic, an orbit, ripples and a sunrise.
@@ -24,5 +24,5 @@
 - [Trindle: a snapshot before every package change](https://trindle.org/safety.html): A system snapshot is taken before and after every package install, update and removal, with its own entry in the boot menu if the computer won't start.
 - [Trindle: programs in boxes, and you in charge](https://trindle.org/security.html): Apps, downloaded files and AI coding agents run in boxes, every permission has a switch, and an assistant works inside a fence.
 - [Thanks](https://trindle.org/thanks.html): The projects Trindle is built on, with a link to each and a way to donate to those that accept it.
-- [A look round Trindle](https://trindle.org/tour.html): The ring, its quick panels, notifications, Settings, Apps and the rest, with a picture of each.
+- [A look round Trindle](https://trindle.org/tour.html): The ring and the bar, quick panels, notifications, Settings, Apps and the rest, with pictures.
 - [Trindle in a virtual machine](https://trindle.org/virtual-machine.html): Trindle has been tested in a QEMU virtual machine with 4 GB of memory, 4 processors and a 30 GB disk. Here is that setup.
