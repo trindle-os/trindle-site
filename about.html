@@ -86,7 +86,7 @@
     <div class="split">
       <div class="panel reveal">
         <div class="ico-row"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg><h2 style="font-size:1.6rem">One program, not a pile of them</h2></div>
-        <p class="lead" style="color:var(--fg)">The ring, Settings, Apps, Screenshot, Activity, Drives, the login screen, the lock screen and the Trindle Installer are all one Rust program.</p>
+        <p class="lead" style="color:var(--fg)">The ring, the bar, Settings, Apps, Screenshot, Activity, Drives, the login screen, the lock screen and the Trindle Installer are all one Rust program.</p>
         <div class="rows">
           <div><b>One program</b><span>Nearly every <code>trindle-</code> command is a link to it. It decides which tool to run from the name you started it with. <code>trindle --names</code> lists them.</span></div>
           <div><b>Its own compositor</b><span><code>trindle-compose</code> is written in Rust on Smithay. It puts every window on the screen and runs the login screen too. It is a separate program, so nothing else has to load the code that draws the screen.</span></div>
@@ -94,7 +94,7 @@
           <div><b>Only one part runs as root</b><span>That part is <code>trindle-admin</code>, started through pkexec. It checks every argument, and it reads passwords only from standard input.</span></div>
         </div>
       </div>
-      <div class="panel reveal d1"><figure><img class="fig" src="img/windows-ring-cut.png" alt="The ring open with four windows running: Folders, Firefox, Thunderbird and Activity, each a tab along the bottom of the outer ring" loading="lazy" width="626" height="626"><figcaption>The ring with four windows open, drawn by Trindle's own code. Each window is a tab along the bottom of the outer ring.</figcaption></figure></div>
+      <div class="panel reveal d1"><figure><img class="fig" src="img/bar-windows.jpg" alt="The bar with four windows open, each a button with its icon and name" loading="lazy" width="1280" height="240"><img class="fig" src="img/windows-ring-cut.png" alt="The ring open with four windows running: Folders, Firefox, Thunderbird and Activity, each a tab along the bottom of the outer ring" loading="lazy" width="626" height="626"><figcaption>Four windows open: buttons on the bar, or tabs along the bottom of the outer ring.</figcaption></figure></div>
     </div>
     <div class="grid g2 reveal" style="margin-top:1.25rem">
       <div class="panel lift"><h3>What it is built on</h3><div class="rows">
