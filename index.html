@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/trindle.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Manrope-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261142">
+<link rel="stylesheet" href="style.css?v=20261233">
 <script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://trindle.org/#org","name":"Trindle","url":"https://trindle.org/","logo":"https://trindle.org/img/trindle.svg","email":"distro@trindle.org","sameAs":["https://github.com/trindle-os"]},{"@type":"WebSite","@id":"https://trindle.org/#site","url":"https://trindle.org/","name":"Trindle","inLanguage":"en-GB","publisher":{"@id":"https://trindle.org/#org"}},{"@type":"WebPage","@id":"https://trindle.org/#page","url":"https://trindle.org/","name":"Trindle","description":"A desktop for Debian with a ring or a bar, your choice. Made for your cursor and your fingertip. Written in Rust.","inLanguage":"en-GB","dateModified":"2026-12-31","isPartOf":{"@id":"https://trindle.org/#site"}}]}</script>
 </head>
 <body>
@@ -54,9 +54,11 @@
 <main id="main">
 <div class="beta-bar big-bar">
   <div class="wrap big-row">
-    <p class="big-title">Beta 5 is here</p>
-    <p class="big-sub">Released after a lot of work.</p>
-    <a class="btn big-btn" href="get/">Download it</a>
+    <div class="big-news">
+      <p class="big-title">Beta 5 is here</p>
+      <a class="btn big-btn" href="get/">Download it</a>
+    </div>
+    <a class="big-ai" href="about.html" aria-label="AI contributions welcome"><img src="img/ai-welcome.png" width="975" height="241" alt="AI contributions welcome"></a>
   </div>
 </div>
 <section class="stage" data-motion="on" aria-labelledby="stage-title">
@@ -80,9 +82,7 @@
       </div>
     </div>
     <div class="orb" id="orb">
-      <div class="orb-pulse" aria-hidden="true"><i></i><i></i><i></i></div>
-      <svg class="orb-dots" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50.00" cy="3.00" r="1.7"/><circle cx="83.23" cy="16.77" r="1.7"/><circle cx="97.00" cy="50.00" r="1.7"/><circle cx="83.23" cy="83.23" r="1.7"/><circle cx="50.00" cy="97.00" r="1.7"/><circle cx="16.77" cy="83.23" r="1.7"/><circle cx="3.00" cy="50.00" r="1.7"/><circle cx="16.77" cy="16.77" r="1.7"/></svg>
-      <div class="orb-tilt"><img class="orb-img" fetchpriority="high" src="img/hero-ring-cut.png" width="640" height="640" alt="The Trindle ring open on the desktop: the time in the middle, with Firefox, Thunderbird, LibreOffice Writer, Folders and Text round it."></div>
+      <div class="orb-tilt"><div class="face face-ring"><img class="orb-img" fetchpriority="high" src="img/hero-ring-cut.png" width="640" height="640" alt="The Trindle ring open on the desktop: the time in the middle, with Firefox, Thunderbird, LibreOffice Writer, Folders and Text round it."></div><div class="face face-bar"><img src="img/bar-closed.jpg" width="1280" height="240" alt="The Trindle bar closed: a thin strip along the foot of the screen."></div><div class="face face-open"><img src="img/bar-desktop.jpg" width="1280" height="240" alt="The bar with its menu open above it: letters from A to Z and every app."></div></div>
     </div>
   </div>
   <button class="stage-pause" type="button" aria-pressed="false" hidden>Pause movement</button>
@@ -103,7 +103,7 @@
     </div>
     <div style="display:grid;gap:1.25rem">
       <figure class="show-card reveal"><img class="fig" src="img/ring-desktop.png" width="630" height="630" loading="lazy" alt="The ring open: favourites round the clock and the switches"><figcaption><b>Ring</b><span>Hidden until you ask for it. It opens in the middle of the screen, and open windows are tabs round its edge.</span></figcaption></figure>
-      <figure class="show-card reveal d1"><img class="fig" src="img/bar-desktop.jpg" width="1280" height="240" loading="lazy" alt="The bar along the foot of the screen with its own menu open: a volume slider, letters from A to Z and every app"><figcaption><b>Bar</b><span>A panel along the foot of the screen with its own menu, your favourites, a button for each open window and the clock.</span></figcaption></figure>
+      <figure class="show-card reveal d1"><img class="fig" src="img/bar-closed.jpg" width="1280" height="240" loading="lazy" alt="The bar closed: a thin strip along the foot of the screen"><img class="fig" src="img/bar-desktop.jpg" width="1280" height="240" loading="lazy" alt="The bar along the foot of the screen with its own menu open: a volume slider, letters from A to Z and every app"><figcaption><b>Bar, closed and open</b><span>A thin strip along the foot of the screen. Its menu rises only when you ask. It holds your favourites, a button for each open window and the clock.</span></figcaption></figure>
     </div>
   </div>
 </section>
