@@ -4,7 +4,7 @@ Thank you for taking an interest in the Trindle website. It really is appreciate
 
 ## Build Trindle's code without knowing how to code
 
-Your AI assistant writes it, you choose the job and try the result. Other ways to help are at [trindle.org/other-ways.html](https://trindle.org/other-ways.html).
+Your AI assistant writes it, you choose the job and try the result. The steps are at [trindle.org/build.html](https://trindle.org/build.html). Other ways to help are at [trindle.org/other-ways.html](https://trindle.org/other-ways.html).
 
 ## Reporting a problem
 
