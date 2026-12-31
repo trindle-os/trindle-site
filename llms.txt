@@ -6,7 +6,7 @@
 
 - [Why Trindle was built this way](https://trindle.org/about.html): Written in Rust, its own compositor included, and made for a mouse, a trackpad or a finger.
 - [Accessibility | Trindle](https://trindle.org/accessibility.html): What has been done to make this site usable, what is still missing, and how to tell us when something shuts you out.
-- [Contribute with AI | Trindle](https://trindle.org/build.html): Help with your AI assistant: report bugs and ideas or translate with no GitHub, or send code through GitHub.
+- [Contribute with AI | Trindle](https://trindle.org/build.html): Help with your AI assistant: report bugs and ideas, or translate Trindle. Code jobs are not open yet.
 - [Complaints | Trindle](https://trindle.org/complaints.html): How to complain about Trindle or this site, and what happens after you do.
 - [Cookies | Trindle](https://trindle.org/cookies.html): This site sets no cookies, runs no analytics and loads nothing from anyone else until you press play on the video. That is why there is no banner.
 - [Download Trindle](https://trindle.org/get/): A desktop with no bar, no dock and no menu: everything lives in one circle, built for your cursor and your fingertip. Written in Rust.
