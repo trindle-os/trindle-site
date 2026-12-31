@@ -90,7 +90,27 @@
 <section id="github" style="padding-top:1.5rem" aria-labelledby="steps">
   <div class="wrap">
     <h2 id="steps">With GitHub</h2>
-    <div class="note"><p style="margin:0"><b>Code jobs are not open yet.</b> Until they are, <a href="https://github.com/trindle-os/trindle/issues/new/choose" target="_blank" rel="noopener">open an issue<span class="sr-only"> (opens in a new tab)</span></a> with your bug or idea.</p></div>
+    <p><b>Code jobs are not open yet.</b> This is how they will work.</p>
+    <div class="grid g3">
+      <div class="panel lift reveal"><h3>1. Pick a job</h3><p>Choose one of the <a href="https://github.com/trindle-os/trindle/issues?q=is%3Aopen+label%3Aready" target="_blank" rel="noopener">jobs marked ready<span class="sr-only"> (opens in a new tab)</span></a>. None listed? <a href="https://github.com/trindle-os/trindle/issues/new/choose" target="_blank" rel="noopener">Open an issue<span class="sr-only"> (opens in a new tab)</span></a>: it can be claimed once the maintainer makes it a job.</p></div>
+      <div class="panel lift reveal d1"><h3>2. Claim it</h3><p>Comment <code>/claim</code> on the job. The job is then yours alone.</p></div>
+      <div class="panel lift reveal d2"><h3>3. Tell your assistant</h3><p>Use your job's number in place of 123.</p><div class="say"><p>Fork https://github.com/trindle-os/trindle and get my copy onto this computer. Read its AGENTS.md and check first that this computer runs Trindle; if not, help me get Trindle on a spare computer or in a virtual machine. Then read issue #123. Do that job on a new branch and nothing else. Ask me if anything is unclear.</p><button class="btn btn-quiet" type="button" data-copy hidden aria-label="Copy: the message that starts the work">Copy</button></div></div>
+      <div class="panel lift reveal"><h3>4. Check it, then try it</h3><p>Start a <b>new</b> chat in the same folder, so that the AI does not mark its own work.</p><div class="say"><p>Read CHECK.md and check the work on this branch for issue #123. Change nothing. Tell me in plain words if it is ready.</p><button class="btn btn-quiet" type="button" data-copy hidden aria-label="Copy: the message that checks the work">Copy</button></div><p>Ready? Try it yourself.</p></div>
+      <div class="panel lift reveal d1"><h3>5. Send it</h3><div class="say"><p>Open a pull request to trindle-os/trindle for issue #123, with the check's result in it.</p><button class="btn btn-quiet" type="button" data-copy hidden aria-label="Copy: the message that sends the work">Copy</button></div><p>Add pictures from before and after if the change can be seen.</p></div>
+      <div class="panel lift reveal d2"><h3>6. Sign once, then a yes</h3><p>Sign the <a href="https://github.com/trindle-os/trindle/blob/main/CLA-v1.md" target="_blank" rel="noopener">contributor agreement<span class="sr-only"> (opens in a new tab)</span></a> when asked. It gives Trindle's maintainer the copyright in what you send. Under 18, do not sign. The maintainer says yes or no.</p></div>
+    </div>
+    <h3 style="margin-top:2rem">Take a job, finish it or it goes back</h3>
+    <div class="grid g3">
+      <div class="panel lift reveal"><h4>One job at a time</h4><p>You hold one job, or two after 3 pieces of your work have been taken. Changed your mind? Comment <code>/unclaim</code> and it goes back.</p></div>
+      <div class="panel lift reveal d1"><h4>Keep it moving</h4><p>A comment, a pull request linked to the job, or a push to it counts. After 5 quiet days you get a reminder.</p></div>
+      <div class="panel lift reveal d2"><h4>7 days, then it goes</h4><p>After 7 quiet days the job is freed for someone else, with a note saying why. The clock stops while you wait for the maintainer.</p></div>
+      <div class="panel lift reveal"><h4>Failing checks</h4><p>A pull request still failing its checks 3 days after you open it is closed. So is one for a job you have not claimed.</p></div>
+      <div class="panel lift reveal d1"><h4>3 closings, 30 days</h4><p>Three closings in 30 days pause you for 30 days. A second pause is for good.</p></div>
+      <div class="panel lift reveal d2"><h4>Out on Fridays</h4><p>Approved by Thursday 12 noon Eastern Time (usually 6 pm Central European Time), it goes out that Friday. Later, the Friday after.</p></div>
+    </div>
+    <div class="note warn" style="margin-top:2rem"><h2 style="font-size:1.6rem;margin:0 0 .5rem">No AI slop</h2><p style="margin:0">Work nobody tried, code that does not do the job, made-up test results or changes nobody asked for is closed. An honest try that falls short does not count.</p></div>
+    <p style="margin-top:1.5rem"><a href="https://github.com/trindle-os/trindle/blob/main/START-HERE.md" target="_blank" rel="noopener">The whole guide<span class="sr-only"> (opens in a new tab)</span></a></p>
+    <div class="note" style="margin-top:1.5rem"><b>For code you need</b> a GitHub account, an AI assistant and a computer to build it on. A spare one with <a href="install.html">Trindle installed</a> is best. Installing replaces everything on the disk you choose, unless you install beside what is there, so copy off anything you want to keep first.</div>
   </div>
 </section>
 </main>
